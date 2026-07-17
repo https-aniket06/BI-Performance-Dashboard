@@ -1,0 +1,113 @@
+
+body {
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:#f1f5f9;
+  color:#0f172a;
+}
+
+header {
+  text-align:center;
+  padding:24px;
+  background:white;
+  border-bottom:1px solid #e5e7eb;
+}
+
+main {
+  max-width:1100px;
+  margin:auto;
+  padding:30px 20px 80px;
+}
+
+.top-grid {
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.upload-card, .kpi-card {
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  box-shadow:0 6px 16px rgba(0,0,0,0.06);
+}
+
+.upload-card button {
+  margin-left:10px;
+  padding:8px 16px;
+  background:#2563eb;
+  border:none;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+#warning {
+  color:#dc2626;
+  margin-top:8px;
+}
+
+.kpi-card {
+  text-align:center;
+}
+
+.kpi-card span {
+  font-size:14px;
+  color:#64748b;
+}
+
+.kpi-card h2 {
+  margin:8px 0 0;
+}
+
+.controls {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.controls select {
+  padding:8px 12px;
+}
+
+.carousel {
+  background:white;
+  border-radius:16px;
+  box-shadow:0 10px 24px rgba(0,0,0,0.08);
+  overflow:hidden;
+}
+
+.slides {
+  display:flex;
+  transition:transform 0.6s ease;
+}
+
+.slide {
+  min-width:100%;
+  padding:20px;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td {
+  border:1px solid #e5e7eb;
+  padding:8px;
+  text-align:center;
+}
+
+th {
+  background:#f8fafc;
+}
+
+footer {
+  position:fixed;
+  bottom:10px;
+  right:14px;
+  font-size:12px;
+  color:#64748b;
+}

@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BI Performance Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>📊 BI Performance Dashboard</h1>
+  <p>Clean • Professional • Power BI Inspired</p>
+</header>
+
+<main>
+  <section class="top-grid">
+    <div class="upload-card">
+      <input type="file" id="csvFile" accept=".csv">
+      <button onclick="loadCSV()">Load Data</button>
+      <div id="warning"></div>
+    </div>
+
+    <div class="kpi-card">
+      <span>Total</span>
+      <h2 id="total">–</h2>
+    </div>
+
+    <div class="kpi-card">
+      <span>Average</span>
+      <h2 id="avg">–</h2>
+    </div>
+  </section>
+
+  <section class="controls">
+    <select id="dimension"></select>
+    <select id="measure"></select>
+  </section>
+
+  <!-- Scroll-controlled carousel -->
+  <section class="carousel" id="carousel">
+    <div class="slides">
+      <div class="slide">
+        <canvas id="chart"></canvas>
+      </div>
+      <div class="slide">
+        <div id="table"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  By Aniket
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
